@@ -11,18 +11,6 @@ An interactive 3D simulation of an electromagnetic plane wave passing through a 
 - 3D plot of the incoming (blue) and outgoing (red) waves with their polarization ellipses
 - Live display of the Jones matrix, input state and output state
 
-## Repository structure
-
-```
-.
-├── README.md
-├── waveplate_simulation.py
-├── docs/
-│   └── physics_and_mathematics.pdf
-└── images/
-    ├── hwp_output.png
-    └── qwp_output.png
-```
 
 ## Getting started
 
